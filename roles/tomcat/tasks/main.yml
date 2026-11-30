@@ -1,0 +1,20 @@
+- name: installer pip
+  apt:
+    name: python3-pip
+    state: present
+
+- name: installer docker et docker-compose
+  apt:
+    name: 
+      - docker.io
+      - docker-compose
+    state: present
+
+- name: lancer le docker 
+  docker_container:
+    name: appjava
+    image: "{{  image  }}" 
+    state: started
+    restart_policy: always
+    ports:
+      - "8081:8080"

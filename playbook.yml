@@ -1,0 +1,7 @@
+---
+- name: lancer 
+  hosts: all
+  become: jenkins
+
+  roles:
+    - tomcat
