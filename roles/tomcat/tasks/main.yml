@@ -11,7 +11,7 @@
     state: present
 
 - name: lancer le docker 
-  docker_container:
+  community.docker.docker_container:
     name: appjava
     image: "{{  image  }}" 
     state: started
