@@ -1,7 +1,8 @@
 ---
 - name: lancer 
   hosts: all
-  become: jenkins
+  become: true
+  become_user: jenkins 
 
   roles:
     - tomcat
